@@ -1,0 +1,33 @@
+
+# Backend
+backend/node_modules/
+backend/.env
+backend/.env.*
+
+# Jangan abaikan contoh konfigurasi
+!backend/.env.example
+
+# File upload
+backend/src/uploads/*
+!backend/src/uploads/.gitkeep
+
+# Flutter
+mobile/.dart_tool/
+mobile/build/
+mobile/.flutter-plugins
+mobile/.flutter-plugins-dependencies
+
+# IDE
+**/.idea/
+**/local.properties
+
+# System
+.DS_Store
+Thumbs.db
+
+# Semua file environment
+**/.env
+**/.env.*
+
+# Tetap izinkan template konfigurasi
+!**/.env.example

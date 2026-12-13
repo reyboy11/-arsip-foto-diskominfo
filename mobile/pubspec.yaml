@@ -1,0 +1,58 @@
+name: mobile
+
+description: "Aplikasi Arsip Foto Diskominfo"
+
+publish_to: 'none'
+
+
+version: 1.0.0+1
+
+
+environment:
+  sdk: ">=3.9.0 <4.0.0"
+
+
+
+dependencies:
+
+  flutter:
+    sdk: flutter
+
+
+  cupertino_icons: ^1.0.8
+
+
+  # koneksi API Express
+  http: ^1.2.2
+
+
+  # upload foto dari HP
+  image_picker: ^1.1.2
+
+
+  # state management
+  provider: ^6.1.2
+
+
+  # cache gambar dari server
+  cached_network_image: ^3.4.1
+
+
+  # simpan data lokal
+  shared_preferences: ^2.3.2
+
+
+
+dev_dependencies:
+
+  flutter_test:
+    sdk: flutter
+
+
+  flutter_lints: ^5.0.0
+
+
+
+flutter:
+
+  uses-material-design: true
